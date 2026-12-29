@@ -1,0 +1,24 @@
+{
+  "name": "Ireland · Fertilizer prices CSO",
+  "hosts": [
+    "ws.cso.ie"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "ie_fertilizer_prices_cso",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "IE_FERTILIZER_PRICES_CSO.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "IE_FERTILIZER_PRICES_CSO.csv"
+      ]
+    }
+  ]
+}
